@@ -1,10 +1,10 @@
 # Kelvin Kandie
 
-**Founder, AEGIS Guardian Technologies Limited · Systems Architect · AI & Cybersecurity Engineer**
+**Founder & CEO, AEGIS Guardian Technologies Limited · Systems Architect · AI & Cybersecurity Engineer**
 
 I build intelligent, secure and scalable technology systems across software engineering, artificial intelligence, cybersecurity, data, cloud architecture and real-time systems.
 
-I am the founder of **[AEGIS Guardian Technologies Limited](https://aegisguardian.dev/)**, the technology company behind A.E.G.I.S. OS. The initiative was previously presented as AEGIS Security Platform.
+I am the Founder and Chief Executive Officer of **[AEGIS Guardian Technologies Limited](https://aegisguardian.dev/)**, the technology company behind A.E.G.I.S. OS. The initiative was previously presented as AEGIS Security Platform.
 
 ## Professional Portfolio
 
